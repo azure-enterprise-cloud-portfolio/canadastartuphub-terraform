@@ -274,11 +274,3 @@ variable "microsoft_client_secret" {
     error_message = "PROD Microsoft Client Secret is required when Microsoft login is enabled."
   }
 }
-
-variable "ses_create_amplify_compute_role" {
-  description = "Create an Amplify compute role for a dev Amplify app."
-  type        = bool
-  default     = false
-}
-
-

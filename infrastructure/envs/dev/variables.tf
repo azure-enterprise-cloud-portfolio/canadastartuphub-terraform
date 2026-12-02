@@ -223,11 +223,6 @@ variable "microsoft_client_secret" {
   }
 }
 
-variable "ses_create_amplify_compute_role" {
-  description = "Create an Amplify compute role for a dev Amplify app."
-  type        = bool
-  default     = false
-}
 
 
 
